@@ -8,6 +8,7 @@ namespace Lapichka.Data
 {
     public class ApplicationDbContext : IdentityDbContext<ApplicationUser>
     {
+        public DbSet<Lapichka.Data.Entities.AnimalType> AnimalType { get; set; } = default!;
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options) { }
 
         public DbSet<ApplicationUser> Users { get; set; }
